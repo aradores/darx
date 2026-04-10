@@ -1,0 +1,14 @@
+apiVersion: v2
+name: axumkit-worker
+description: AxumKit Background Worker
+type: application
+version: 0.4.0
+appVersion: "0.4.0"
+keywords:
+  - axum
+  - worker
+  - rust
+home: https://github.com/Repay-PH-Dev/aid-distribution-system
+maintainers:
+  - name: Repay Dev
+    email: aradores@repay.ph

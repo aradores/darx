@@ -1,0 +1,77 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Environment files
+*.env
+*.env.local
+*.env.*.local
+!e2e/e2e_env/*.env
+
+# === Backend (Rust/Axum) ===
+backend/target/
+backend/debug/
+backend/**/*.rs.bk
+backend/**/*.pdb
+backend/**/mutants.out*/
+backend/docker.env
+backend/docker_env/
+backend/logs/
+backend/reference/
+!backend/docs/reference/
+backend/k8s/overlays/*/secrets/
+
+# === Desktop (Tauri + Next.js) ===
+desktop/node_modules/
+desktop/.pnp
+desktop/.pnp.js
+desktop/coverage/
+desktop/.next/
+desktop/out/
+desktop/dist/
+desktop/build/
+desktop/npm-debug.log*
+desktop/yarn-debug.log*
+desktop/yarn-error.log*
+desktop/.pnpm-debug.log*
+desktop/.vercel/
+desktop/*.tsbuildinfo
+desktop/src-tauri/target/
+
+# === Mobile (Flutter) ===
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/pubspec.lock
+mobile/**/doc/api/
+mobile/**/ios/Flutter/.last_build_id
+mobile/lib/generated_plugin_registrant.dart
+mobile/app.*.symbols
+mobile/app.*.map.json
+mobile/android/app/debug
+mobile/android/app/profile
+mobile/android/app/release
+mobile/*.freezed.dart
+mobile/*.g.dart
+mobile/ios/Podfile.lock
+mobile/.claude/
+mobile/.opencode/
+
+dswd.pdf
+
+# Generated files
+*.class
+*.log
+*.pyc
+*.swp
